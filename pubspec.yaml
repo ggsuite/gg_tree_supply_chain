@@ -1,6 +1,6 @@
 name: gg_tree_supply_chain
 description: "The bridge between gg_tree and supply_chain: depend on values of a tree in the supply chain, and write results back into the tree."
-version: 0.0.1
+version: 1.0.0
 repository: https://github.com/ggsuite/gg_tree_supply_chain.git
 
 environment:

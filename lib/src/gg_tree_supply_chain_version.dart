@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `gg_tree_supply_chain` package.
-const String ggTreeSupplyChainVersion = '0.0.1';
+const String ggTreeSupplyChainVersion = '1.0.0';
