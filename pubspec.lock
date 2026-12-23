@@ -233,6 +233,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.5.0"
+  gg_fake_stopwatch:
+    dependency: transitive
+    description:
+      name: gg_fake_stopwatch
+      sha256: "3fd05ee439f42155eec6cf9a7679c00ba125b474eaa89bf38a8d701f063a642f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.4.0"
+  gg_fake_timer:
+    dependency: transitive
+    description:
+      name: gg_fake_timer
+      sha256: ed2a905a0c28cebd8cfcdf626e6a52eb5c271ec52fa7775bea7e09536d412140
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.2.0"
   gg_hash:
     dependency: transitive
     description:
@@ -242,7 +258,7 @@ packages:
     source: hosted
     version: "1.3.0"
   gg_json:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: gg_json
       sha256: a6094996fcb1aa36f209060f0db1fefcd02fcd11649491763138331eb5dac253
@@ -257,6 +273,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.2.0"
+  gg_once_per_cycle:
+    dependency: transitive
+    description:
+      name: gg_once_per_cycle
+      sha256: dab574364c6adc0e5f659bfcacde8a2bfbd0ed1ba53930893a1908bf92d61406
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.5.0"
   gg_process:
     dependency: transitive
     description:
@@ -265,6 +289,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.6.0"
+  gg_tree:
+    dependency: "direct main"
+    description:
+      name: gg_tree
+      sha256: "06a06bc559e9797ca69fdf20e1f6536c341a46e74a7d42b76f39f2a6426f954d"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.9.0"
   glob:
     dependency: transitive
     description:
@@ -305,6 +337,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
+  json_annotation:
+    dependency: transitive
+    description:
+      name: json_annotation
+      sha256: "2a743920d81b7910627f68ee2c9ac1fc0bfee32b9fc3403587d7c6791ca12f80"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.12.0"
   lints:
     dependency: "direct dev"
     description:
@@ -473,6 +513,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.1"
+  supply_chain:
+    dependency: "direct main"
+    description:
+      name: supply_chain
+      sha256: "725d98254472d66cc67d6efed0ec7925e8928d4913313db832fdab25631cae20"
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.7.0"
   term_glyph:
     dependency: transitive
     description:

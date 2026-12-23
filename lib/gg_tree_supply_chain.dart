@@ -8,4 +8,5 @@
 /// the supply chain, and write results back into the tree.
 library;
 
-export 'src/gg_tree_supply_chain.dart';
+export 'src/realtime.dart';
+export 'src/tree_supply_chain.dart';
